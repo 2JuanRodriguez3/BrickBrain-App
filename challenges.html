@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BrickBrain | Adaptive Challenges</title>
+
+    <!-- Shared BrickBrain Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Adaptive Challenges Styles -->
+    <link rel="stylesheet" href="css/challenges.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                <i class="fa-solid fa-cubes"></i>
+            </div>
+
+            <div>
+                <h1>BrickBrain</h1>
+                <p>Build. Learn. Adapt.</p>
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="inventory.html" class="nav-item">
+                <i class="fa-solid fa-cube"></i>
+                <span>My Inventory</span>
+            </a>
+
+            <a href="challenges.html" class="nav-item active">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Adaptive Challenges</span>
+            </a>
+
+            <a href="creations.html" class="nav-item">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>My Creations</span>
+            </a>
+
+            <a href="analytics.html" class="nav-item">
+                <i class="fa-solid fa-chart-simple"></i>
+                <span>Analytics</span>
+            </a>
+
+            <a href="settings.html" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <!-- PROFILE -->
+
+        <div class="profile-card">
+
+            <div class="avatar">
+                JR
+            </div>
+
+            <div class="profile-info">
+                <strong>Juan Rodriguez</strong>
+                <span>Builder Level 1</span>
+            </div>
+
+            <div class="xp-bar">
+                <div class="xp-progress"></div>
+            </div>
+
+            <small>0 / 500 XP</small>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =========================================
+             PAGE HEADER
+        ========================================== -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h2>Adaptive Challenges</h2>
+
+                <p>
+                    Create personalized LEGO challenges that adapt
+                    to your building experience.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- =========================================
+             CHALLENGE CREATOR + RECOMMENDATION
+        ========================================== -->
+
+        <section class="challenge-page-grid">
+
+
+            <!-- =====================================
+                 CHALLENGE CREATOR
+            ====================================== -->
+
+            <div class="panel challenge-builder-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            ADAPTIVE COACH
+                        </span>
+
+                        <h3>Create a Challenge</h3>
+
+                    </div>
+
+
+                    <div
+                        class="difficulty-badge"
+                        id="recommendationBadge"
+                    >
+                        Beginner Recommended
+                    </div>
+
+                </div>
+
+
+                <!--
+                    JavaScript will dynamically replace the
+                    contents of this area while generating,
+                    customizing, starting, and finishing challenges.
+                -->
+
+                <div
+                    class="challenge-content"
+                    id="challengeContent"
+                >
+
+                    <div class="challenge-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+
+                    <h2>
+                        Ready for your next build?
+                    </h2>
+
+
+                    <p>
+                        Let BrickBrain create a challenge using your
+                        recommended difficulty, or customize the
+                        experience yourself.
+                    </p>
+
+
+                    <div class="challenge-choice-buttons">
+
+                        <button
+                            class="primary-button"
+                            id="quickGenerate"
+                        >
+
+                            <i class="fa-solid fa-bolt"></i>
+
+                            Quick Generate
+
+                        </button>
+
+
+                        <button
+                            class="customize-button"
+                            id="customizeChallenge"
+                        >
+
+                            <i class="fa-solid fa-sliders"></i>
+
+                            Customize Challenge
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 RECOMMENDATION
+            ====================================== -->
+
+            <div class="panel adaptive-info-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            BRICKBRAIN RECOMMENDS
+                        </span>
+
+                        <h3>Your Difficulty</h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="recommendation-display">
+
+                    <div class="recommendation-brain">
+
+                        <i class="fa-solid fa-brain"></i>
+
+                    </div>
+
+
+                    <small>
+                        Recommended Difficulty
+                    </small>
+
+
+                    <div
+                        class="recommended-level"
+                        id="recommendedDifficulty"
+                    >
+                        Beginner
+                    </div>
+
+
+                    <p id="recommendationDescription">
+                        Complete challenges and rate their difficulty
+                        to help BrickBrain learn your building experience.
+                    </p>
+
+
+                    <div class="recommendation-status">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <span id="recommendationStatus">
+                            Ready to learn from your builds
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CHALLENGE OVERVIEW
+        ========================================== -->
+
+        <section class="challenge-overview-grid">
+
+
+            <!-- =====================================
+                 CHALLENGE STATS
+            ====================================== -->
+
+            <div class="panel challenge-stats-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            YOUR PROGRESS
+                        </span>
+
+                        <h3>Challenge Stats</h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="challenge-stats-grid">
+
+
+                    <!-- COMPLETED -->
+
+                    <div class="challenge-stat">
+
+                        <div class="challenge-stat-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div>
+
+                            <strong id="completedCount">
+                                0
+                            </strong>
+
+                            <span>
+                                Completed
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STREAK -->
+
+                    <div class="challenge-stat">
+
+                        <div class="challenge-stat-icon">
+                            <i class="fa-solid fa-fire"></i>
+                        </div>
+
+                        <div>
+
+                            <strong id="streakCount">
+                                0
+                            </strong>
+
+                            <span>
+                                Current Streak
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- QUICK GENERATED -->
+
+                    <div class="challenge-stat">
+
+                        <div class="challenge-stat-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+
+                        <div>
+
+                            <strong id="quickCount">
+                                0
+                            </strong>
+
+                            <span>
+                                Quick Generated
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CUSTOM -->
+
+                    <div class="challenge-stat">
+
+                        <div class="challenge-stat-icon">
+                            <i class="fa-solid fa-sliders"></i>
+                        </div>
+
+                        <div>
+
+                            <strong id="customCount">
+                                0
+                            </strong>
+
+                            <span>
+                                Custom Challenges
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 FEEDBACK
+            ====================================== -->
+
+            <div class="panel feedback-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            ADAPTIVE FEEDBACK
+                        </span>
+
+                        <h3>Difficulty Feedback</h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="feedback-list">
+
+
+                    <!-- TOO EASY -->
+
+                    <div class="feedback-item">
+
+                        <div class="feedback-row">
+
+                            <div class="feedback-label">
+
+                                <i class="fa-solid fa-arrow-down"></i>
+
+                                Too Easy
+
+                            </div>
+
+                            <span
+                                class="feedback-count"
+                                id="tooEasyCount"
+                            >
+                                0
+                            </span>
+
+                        </div>
+
+
+                        <div class="feedback-bar">
+
+                            <div
+                                class="feedback-progress"
+                                id="tooEasyBar"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- JUST RIGHT -->
+
+                    <div class="feedback-item">
+
+                        <div class="feedback-row">
+
+                            <div class="feedback-label">
+
+                                <i class="fa-solid fa-check"></i>
+
+                                Just Right
+
+                            </div>
+
+                            <span
+                                class="feedback-count"
+                                id="justRightCount"
+                            >
+                                0
+                            </span>
+
+                        </div>
+
+
+                        <div class="feedback-bar">
+
+                            <div
+                                class="feedback-progress"
+                                id="justRightBar"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TOO HARD -->
+
+                    <div class="feedback-item">
+
+                        <div class="feedback-row">
+
+                            <div class="feedback-label">
+
+                                <i class="fa-solid fa-arrow-up"></i>
+
+                                Too Hard
+
+                            </div>
+
+                            <span
+                                class="feedback-count"
+                                id="tooHardCount"
+                            >
+                                0
+                            </span>
+
+                        </div>
+
+
+                        <div class="feedback-bar">
+
+                            <div
+                                class="feedback-progress"
+                                id="tooHardBar"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             RECENT CHALLENGES
+        ========================================== -->
+
+        <section class="panel recent-challenges-panel">
+
+            <div class="panel-header">
+
+                <div>
+
+                    <span class="section-label">
+                        BUILD HISTORY
+                    </span>
+
+                    <h3>Recent Challenges</h3>
+
+                </div>
+
+            </div>
+
+
+            <!--
+                JavaScript will replace this empty state
+                with completed challenges.
+            -->
+
+            <div
+                class="challenge-history"
+                id="challengeHistory"
+            >
+
+                <div class="challenge-history-empty">
+
+                    <i class="fa-solid fa-cubes-stacked"></i>
+
+                    <h4>
+                        No challenges completed yet
+                    </h4>
+
+                    <p>
+                        Complete your first BrickBrain challenge
+                        and your build history will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             FOOTER
+        ========================================== -->
+
+        <footer>
+
+            <p>
+                BrickBrain • Adaptive LEGO Design Coach
+            </p>
+
+            <span>
+                Student Innovation Project
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- =========================================
+     ADAPTIVE CHALLENGE JAVASCRIPT
+========================================== -->
+
+<script src="js/inventory-shared.js"></script>
+<script src="js/challenges.js"></script>
+
+</body>
+
+</html>

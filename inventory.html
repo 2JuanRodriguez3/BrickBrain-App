@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BrickBrain | My Inventory</title>
+
+    <!-- Shared BrickBrain Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Adaptive Challenges Styles -->
+    <link rel="stylesheet" href="css/inventory.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                <i class="fa-solid fa-cubes"></i>
+            </div>
+
+            <div>
+                <h1>BrickBrain</h1>
+                <p>Build. Learn. Adapt.</p>
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="inventory.html" class="nav-item active">
+                <i class="fa-solid fa-cube"></i>
+                <span>My Inventory</span>
+            </a>
+
+            <a href="challenges.html" class="nav-item">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Adaptive Challenges</span>
+            </a>
+
+            <a href="creations.html" class="nav-item">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>My Creations</span>
+            </a>
+
+            <a href="analytics.html" class="nav-item">
+                <i class="fa-solid fa-chart-simple"></i>
+                <span>Analytics</span>
+            </a>
+
+            <a href="settings.html" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <!-- PROFILE -->
+
+        <div class="profile-card">
+
+            <div class="avatar">
+                JR
+            </div>
+
+            <div class="profile-info">
+                <strong>Juan Rodriguez</strong>
+                <span>Builder Level 1</span>
+            </div>
+
+            <div class="xp-bar">
+                <div class="xp-progress"></div>
+            </div>
+
+            <small>0 / 500 XP</small>
+
+        </div>
+
+    </aside>
+
+
+<main class="main-content">
+<header class="topbar"><div><h2>My Inventory</h2><p>Track your LEGO pieces and prepare for personalized challenges.</p></div></header>
+<section class="inventory-summary"><div class="panel"><span class="section-label">YOUR COLLECTION</span><h3 id="totalPieces">0</h3><p>Total Pieces</p></div><div class="panel"><span class="section-label">INVENTORY</span><h3 id="uniquePieces">0</h3><p>Unique Entries</p></div><div class="panel"><span class="section-label">CATEGORIES</span><h3 id="categoryCount">0</h3><p>Categories Used</p></div></section>
+<section class="inventory-layout"><div class="panel"><div class="panel-header"><h3>Add LEGO Pieces</h3></div>
+<form id="pieceForm"><label for="pieceName">Piece name</label><input id="pieceName" maxlength="80" placeholder="e.g. 2x4 Brick" required>
+<label for="pieceCategory">Category</label><select id="pieceCategory"><option>Bricks</option><option>Plates</option><option>Wheels</option><option>Technic</option><option>Other</option></select>
+<label for="pieceQuantity">Quantity</label><input id="pieceQuantity" type="number" min="1" max="100000" value="1" required>
+<button class="primary-button" type="submit"><i class="fa-solid fa-plus"></i> Add to Inventory</button><p id="formMessage" role="status"></p></form></div>
+<div class="panel"><div class="panel-header"><h3>Saved Pieces</h3></div><div class="inventory-filters"><input id="searchPieces" placeholder="Search your pieces..." aria-label="Search pieces"><select id="filterCategory" aria-label="Filter category"><option value="">All categories</option><option>Bricks</option><option>Plates</option><option>Wheels</option><option>Technic</option><option>Other</option></select></div><div id="inventoryList" aria-live="polite"></div></div></section>
+<footer><p>BrickBrain • Adaptive LEGO Design Coach</p><span>Student Innovation Project</span></footer>
+</main></div><script src="js/inventory-shared.js"></script><script src="js/inventory.js"></script></body></html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BrickBrain | My Creations</title>
+
+    <!-- Shared BrickBrain Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Adaptive Challenges Styles -->
+    <link rel="stylesheet" href="css/creations.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                <i class="fa-solid fa-cubes"></i>
+            </div>
+
+            <div>
+                <h1>BrickBrain</h1>
+                <p>Build. Learn. Adapt.</p>
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="inventory.html" class="nav-item">
+                <i class="fa-solid fa-cube"></i>
+                <span>My Inventory</span>
+            </a>
+
+            <a href="challenges.html" class="nav-item">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Adaptive Challenges</span>
+            </a>
+
+            <a href="creations.html" class="nav-item active">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>My Creations</span>
+            </a>
+
+            <a href="analytics.html" class="nav-item">
+                <i class="fa-solid fa-chart-simple"></i>
+                <span>Analytics</span>
+            </a>
+
+            <a href="settings.html" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <!-- PROFILE -->
+
+        <div class="profile-card">
+
+            <div class="avatar">
+                JR
+            </div>
+
+            <div class="profile-info">
+                <strong>Juan Rodriguez</strong>
+                <span>Builder Level 1</span>
+            </div>
+
+            <div class="xp-bar">
+                <div class="xp-progress"></div>
+            </div>
+
+            <small>0 / 500 XP</small>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="main-content">
+<header class="topbar"><div><h2>My Creations</h2><p>Explore your completed builds and track your creative journey.</p></div></header>
+<section class="creations-summary">
+<div class="panel"><span class="section-label">YOUR COLLECTION</span><h3 id="totalCreations">0</h3><p>Saved Creations</p></div>
+<div class="panel"><span class="section-label">BUILDING PROGRESS</span><h3 id="completedChallenges">0</h3><p>Completed Challenges</p></div>
+<div class="panel"><span class="section-label">ADAPTIVE COACH</span><h3 id="currentDifficulty">Beginner</h3><p>Recommended Difficulty</p></div>
+</section>
+<section class="panel creations-panel">
+<div class="panel-header"><div><span class="section-label">YOUR BUILD HISTORY</span><h3>Saved Creations</h3></div></div>
+<div class="creations-filters">
+<input type="text" id="searchCreations" placeholder="Search your creations..." aria-label="Search creations">
+<select id="filterDifficulty" aria-label="Filter difficulty"><option value="">All Difficulties</option><option value="Beginner">Beginner</option><option value="Easy">Easy</option><option value="Intermediate">Intermediate</option><option value="Advanced">Advanced</option><option value="Expert">Expert</option></select>
+<select id="filterBuildType" aria-label="Filter build type"><option value="">All Build Types</option><option value="Vehicle">Vehicle</option><option value="Building">Building</option><option value="Creature">Creature</option><option value="Robot">Robot</option></select>
+</div>
+<div id="creationsList" class="creations-grid" aria-live="polite">
+<div class="empty-state"><i class="fa-solid fa-layer-group"></i><h4>No creations yet</h4><p>Complete a building challenge to start creating your personal LEGO collection.</p><a href="challenges.html" class="primary-button">Create a Challenge</a></div>
+</div></section>
+<footer><p>BrickBrain • Adaptive LEGO Design Coach</p><span>Student Innovation Project</span></footer>
+</main></div>
+<script src="js/creations.js"></script>
+</body></html>
